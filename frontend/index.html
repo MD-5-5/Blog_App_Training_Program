@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog App</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="editor">
+        <div>
+          <p class="eyebrow">MongoDB CRUD</p>
+          <h1>Blog App</h1>
+        </div>
+
+        <form id="blog-form">
+          <input type="hidden" id="blog-id" />
+
+          <label for="title">Title</label>
+          <input id="title" name="title" type="text" placeholder="Write a clear title" required />
+
+          <label for="author">Author</label>
+          <input id="author" name="author" type="text" placeholder="Your name" required />
+
+          <label for="content">Content</label>
+          <textarea id="content" name="content" rows="7" placeholder="Write your blog post" required></textarea>
+
+          <div class="actions">
+            <button type="submit" id="submit-btn">Create Blog</button>
+            <button type="button" id="cancel-btn" class="secondary" hidden>Cancel Edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="posts">
+        <div class="posts-header">
+          <h2>All Blogs</h2>
+          <button type="button" id="refresh-btn" class="secondary">Refresh</button>
+        </div>
+
+        <p id="status" class="status">Loading blogs...</p>
+        <div id="blogs" class="blog-list"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
